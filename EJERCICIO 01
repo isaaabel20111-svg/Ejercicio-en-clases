@@ -1,0 +1,30 @@
+Algoritmo verificarprimo
+	//realice un programa que lea un numero entero y verifique si es primo o no  a.)  desarrolle el diagrama de flujo describiendo los procesos a realizar b) explique de manera descriptiva el proceso de desarrollar  c) desrrolla el codigo en pseint  y sube su codigo en repositorio //
+	
+		Definir num, div, cont, residuo Como Entero
+		
+		Escribir "Ingrese numero:"
+		Leer num
+		
+		cont <- 0
+		div <- 1
+		
+		Mientras div <= num Hacer
+			
+			residuo <- num - (num / div) * div
+			
+			Si residuo == 0 Entonces
+				cont <- cont + 1
+			SiNo
+			
+			FinSi
+			
+			div <- div + 1
+		FinMientras
+		
+		Si cont == 2 Entonces
+			Escribir "Es primo"
+		SiNo
+			Escribir "No es primo"
+		FinSi
+FinAlgoritmo
